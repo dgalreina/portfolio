@@ -6,7 +6,7 @@ type ImageFile = { src: string; width: number; height: number };
 export type GalleryImage = ImageFile & { variants?: Partial<Record<Locale, ImageFile>> };
 
 export type Project = {
-  slug: "zitytraining" | "china-history" | "historical-documents-reader";
+  slug: "zitytraining" | "china-history" | "historical-documents-reader" | "elite-trainer";
   tech: string[];
   /** Screenshot shown by default. Omit it (project not built yet) to show an empty box. */
   image?: string;
@@ -32,6 +32,27 @@ export type Project = {
 
 // TODO: fill in tech, demo and repo URLs. Buttons are hidden when a URL is missing.
 export const projects: Project[] = [
+  {
+    slug: "elite-trainer",
+    tech: [
+      "TypeScript",
+      "Claude API (Anthropic SDK)",
+      "Tool calling",
+      "Zod",
+      "NestJS",
+      "MongoDB Atlas",
+      "Expo",
+      "React Native",
+      "AWS ECS Fargate",
+      "API Gateway",
+      "Cognito",
+      "AWS CDK",
+      "Docker",
+    ],
+    demo: "https://dgalreina.github.io/trainer/",
+    repo: "https://github.com/dgalreina/trainer",
+    status: "live",
+  },
   {
     slug: "historical-documents-reader",
     image: "/projects/historical-documents-reader.jpg",
