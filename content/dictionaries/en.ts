@@ -10,7 +10,7 @@ export const en: Dictionary = {
   hero: {
     role: "Senior full-stack developer",
     tagline:
-      "I build web applications end to end with React, Angular, Node (NestJS) or Python. And crystal-clear code.",
+      "I build web applications end to end with React, Angular, Node (NestJS) or Python.",
     seeProjects: "See projects",
     contactMe: "Get in touch",
   },
