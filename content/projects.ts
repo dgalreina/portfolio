@@ -34,6 +34,11 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "elite-trainer",
+    image: "/projects/elite-trainer.jpg",
+    video: "/projects/elite-trainer.mp4",
+    portrait: true,
+    fullVideo: "/projects/elite-trainer-full.mp4",
+    poster: "/projects/elite-trainer-poster.jpg",
     tech: [
       "TypeScript",
       "Claude API (Anthropic SDK)",
