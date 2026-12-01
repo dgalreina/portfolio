@@ -49,7 +49,6 @@ export const projects: Project[] = [
       "AWS CDK",
       "Docker",
     ],
-    demo: "https://dgalreina.github.io/trainer/",
     repo: "https://github.com/dgalreina/trainer",
     status: "live",
   },
