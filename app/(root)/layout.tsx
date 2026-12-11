@@ -5,7 +5,7 @@ import "../globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: `${profile.name} · Senior full-stack developer`,
+  title: `${profile.name} · Senior Full-stack Engineer`,
   description: `${profile.name}, senior full-stack developer. Projects, résumé and contact.`,
   alternates: { canonical: "/en/" },
 };

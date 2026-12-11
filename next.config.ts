@@ -9,9 +9,6 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   basePath,
   images: { unoptimized: true },
-  experimental: {
-    agentFeedback: true,
-  },
   turbopack: {
     rules: {
       "*.css": {
